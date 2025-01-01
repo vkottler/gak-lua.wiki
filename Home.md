@@ -14,9 +14,9 @@
 
 ### Retribution
 
-![image](https://github.com/user-attachments/assets/0b3b10d9-dab0-456a-b92e-a36c64984b5f)
+![image](https://github.com/user-attachments/assets/b701145f-6dff-46ef-b6f5-7344b8a01765)
 
-![image](https://github.com/user-attachments/assets/4f4aa874-be27-4f0d-bcab-4776601004ce)
+![image](https://github.com/user-attachments/assets/15cdb74d-f322-4afe-a391-bc9cc9634549)
 
 ## Monk
 
