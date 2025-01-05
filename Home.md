@@ -1,5 +1,29 @@
 # Notes
 
+## Druid
+
+### Balance
+
+#### Help Bar
+
+(thorns could go on main bar?)
+
+![image](https://github.com/user-attachments/assets/4c942a96-66ca-4ae2-ba38-0b0b76227424)
+
+#### Moonkin Form
+
+same as no form, should the damage buttons all switch to moonkin??
+
+![image](https://github.com/user-attachments/assets/31b852de-f3e5-4593-98b8-84e5a1c18d36)
+
+#### Cat Form
+
+![image](https://github.com/user-attachments/assets/0d4412b4-0aaf-4634-98ae-e6188e69bf2a)
+
+#### Bear Form
+
+![image](https://github.com/user-attachments/assets/e914a190-8219-46a0-88f6-51a5ab7cabee)
+
 ## Dragon Riding
 
 ![image](https://github.com/user-attachments/assets/30bd685e-fabd-4854-a04f-d79377747449)
