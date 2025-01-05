@@ -8,7 +8,7 @@
 
 (thorns could go on main bar?)
 
-![image](https://github.com/user-attachments/assets/4c942a96-66ca-4ae2-ba38-0b0b76227424)
+![image](https://github.com/user-attachments/assets/b82f6e9c-6b2d-4a27-911e-7bf53289214f)
 
 #### Moonkin Form
 
