@@ -2,6 +2,16 @@
 
 ## Druid
 
+### Restoration
+
+![image](https://github.com/user-attachments/assets/1b1a58bd-8357-4aeb-808b-1d8af71c5aad)
+
+![image](https://github.com/user-attachments/assets/23303b18-e49d-416c-b272-6c7b03e50a6c)
+
+![image](https://github.com/user-attachments/assets/63ea5134-4ab9-49f7-87f2-437280abddb4)
+
+![image](https://github.com/user-attachments/assets/0b3ff52c-52d6-4ba8-9e56-c06103a4e613)
+
 ### Balance
 
 #### Help Bar
